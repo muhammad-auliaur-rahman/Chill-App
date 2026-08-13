@@ -6,13 +6,22 @@ export default function Login() {
   const [showPassword, setShowPassword] = useState(false);
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
-
+  const [errorMessage, setErrorMessage] = useState("");
   const navigate = useNavigate();
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    console.log({ username, password });
-    navigate("/Beranda");
+    const savedUser = JSON.parse(localStorage.getItem("user"));
+    if (!savedUser) {
+      setErrorMessage("Belum ada akun yang terdaftar");
+      return;
+    }
+    if (username === savedUser.username && password === savedUser.password) {
+      setErrorMessage("Login Berhasil");
+      navigate("/dasboard/beranda");
+    } else {
+      setErrorMessage("Username atau kata sandi salah!");
+    }
   };
 
   return (
@@ -27,6 +36,18 @@ export default function Login() {
         </div>
 
         <form onSubmit={handleSubmit} className="login-form">
+          {errorMessage && (
+            <p
+              style={{
+                color: "red",
+                fontSize: "14px",
+                marginBottom: "15px",
+                textAlign: "center",
+              }}
+            >
+              {errorMessage}
+            </p>
+          )}
           <div className="input-group">
             <label htmlFor="username">Username</label>
             <input
@@ -84,7 +105,7 @@ export default function Login() {
             <button
               type="button"
               className="btn-google"
-              onClick={() => navigate("/Beranda")}
+              onClick={() => navigate("/dasboard/beranda")}
             >
               <svg
                 className="google-icon"

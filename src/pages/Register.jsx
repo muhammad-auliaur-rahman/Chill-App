@@ -22,9 +22,10 @@ export default function Register() {
       return;
     }
     setErrorMessage("");
-    console.log({ email, username, password });
+    const userData = { email, username, password };
+    localStorage.setItem("user", JSON.stringify(userData));
     // Setelah berhasil daftar, bisa diarahkan ke halaman login atau beranda
-    navigate("/Beranda");
+    navigate("/dasboard/beranda");
   };
 
   return (
@@ -141,7 +142,7 @@ export default function Register() {
             <button
               type="button"
               className="btn-google"
-              onClick={() => navigate("/Beranda")}
+              onClick={() => navigate("/dasboard/beranda")}
             >
               <svg
                 className="google-icon"

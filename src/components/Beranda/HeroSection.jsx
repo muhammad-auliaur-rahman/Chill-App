@@ -1,6 +1,6 @@
 import { useState } from "react";
-import { DataHero } from "../Data/DataDummy.js";
-import "../styles/Hero.css";
+import { DataHero } from "../../Data/DataDummy.js";
+import "../../styles/Hero.css";
 
 function HeroSection() {
   const [isMuted, setIsMuted] = useState(true);

@@ -5,19 +5,24 @@ import Register from "./pages/Register";
 import Series from "./pages/Series";
 import Film from "./pages/Film";
 import DaftarSaya from "./pages/DaftarSaya";
-// import Navbar from "./components/Navbar";
+import UserPages from "./pages/UserPages";
+import Layout from "./components/Layout";
 
 function App() {
   return (
     <>
-      {/* <Navbar /> */}
       <Routes>
-        <Route path="/" element={<Login />} />
-        <Route path="/Beranda" element={<Beranda />} />
-        <Route path="/Register" element={<Register />} />
-        <Route path="/Series" element={<Series />} />
-        <Route path="/Film" element={<Film />} />
-        <Route path="/DaftarSaya" element={<DaftarSaya />} />
+        <Route>
+          <Route path="/" element={<Login />} />
+          <Route path="/Register" element={<Register />} />
+        </Route>
+        <Route path="/dasboard" element={<Layout />}>
+          <Route path="beranda" element={<Beranda />} />
+          <Route path="series" element={<Series />} />
+          <Route path="film" element={<Film />} />
+          <Route path="daftarSaya" element={<DaftarSaya />} />
+          <Route path="profile" element={<UserPages />} />
+        </Route>
       </Routes>
     </>
   );

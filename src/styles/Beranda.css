@@ -1,14 +1,13 @@
-main {
+.content-container {
   position: relative;
   margin: 0;
-  padding: 40px 80px;
+  padding: 0 80px;
   width: 100%;
   box-sizing: border-box;
   display: block;
   /* z-index: 3; */
   background-color: #181a1c;
 }
-
 body {
   background-color: #181a1c;
 }

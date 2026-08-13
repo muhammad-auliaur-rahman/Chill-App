@@ -15,9 +15,9 @@ function Navbar() {
           <img src="/logo/CHILL.png" alt="Chill-Logo" className="Chill-Logo" />
         </div>
 
-        <NavLink to="/Series">Series</NavLink>
-        <NavLink to="/Film">Film</NavLink>
-        <NavLink to="/DaftarSaya">Daftar Saya</NavLink>
+        <NavLink to="/dasboard/series">Series</NavLink>
+        <NavLink to="/dasboard/film">Film</NavLink>
+        <NavLink to="/dasboard/daftarSaya">Daftar Saya</NavLink>
       </div>
 
       <div className="nav-right">
@@ -26,13 +26,13 @@ function Navbar() {
           <img src="/Vector.png" alt=">" className="Panah" />
         </button>
         <div className="Menu" style={isClick ? { opacity: "1" } : {}}>
-          <NavLink to="/Profil">
+          <NavLink to="/dasboard/profile">
             <span>
               <ion-icon name="person"></ion-icon>
             </span>
             Profil Saya
           </NavLink>
-          <NavLink to="/Langganan">
+          <NavLink to="/dasboard/langganan">
             <span>
               <ion-icon name="star"></ion-icon>
             </span>
