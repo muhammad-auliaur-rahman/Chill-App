@@ -7,6 +7,7 @@ import Film from "./pages/Film";
 import DaftarSaya from "./pages/DaftarSaya";
 import UserPages from "./pages/UserPages";
 import Layout from "./components/Layout";
+import Dasboard from "./pages/Dasboard";
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
           <Route path="film" element={<Film />} />
           <Route path="daftarSaya" element={<DaftarSaya />} />
           <Route path="profile" element={<UserPages />} />
+          <Route path="admin" element={<Dasboard />} />
         </Route>
       </Routes>
     </>

@@ -15,8 +15,8 @@ function Navbar() {
           <img src="/logo/CHILL.png" alt="Chill-Logo" className="Chill-Logo" />
         </div>
 
-        <NavLink to="/dasboard/series">Series</NavLink>
-        <NavLink to="/dasboard/film">Film</NavLink>
+        <NavLink to="/dasboard/beranda">Home</NavLink>
+        <NavLink to="/dasboard/admin">Dasboard Admin</NavLink>
         <NavLink to="/dasboard/daftarSaya">Daftar Saya</NavLink>
       </div>
 
