@@ -8,6 +8,7 @@ import DaftarSaya from "./pages/DaftarSaya";
 import UserPages from "./pages/UserPages";
 import Layout from "./components/Layout";
 import Dasboard from "./pages/Dasboard";
+import Langganan from "./pages/Langganan";
 
 function App() {
   return (
@@ -24,6 +25,7 @@ function App() {
           <Route path="daftarSaya" element={<DaftarSaya />} />
           <Route path="profile" element={<UserPages />} />
           <Route path="admin" element={<Dasboard />} />
+          <Route path="langganan" element={<Langganan />} />
         </Route>
       </Routes>
     </>

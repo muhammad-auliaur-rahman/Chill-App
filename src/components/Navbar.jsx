@@ -25,7 +25,7 @@ function Navbar() {
           <img src="/profil.png" alt="Profil" className="foto-profil" />
           <img src="/Vector.png" alt=">" className="Panah" />
         </button>
-        <div className="Menu" style={isClick ? { opacity: "1" } : {}}>
+        <div className="Menu" style={isClick ? { display: "block" } : {}}>
           <NavLink to="/dasboard/profile">
             <span>
               <ion-icon name="person"></ion-icon>

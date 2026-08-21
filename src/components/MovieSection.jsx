@@ -90,7 +90,7 @@ function MovieSection({ judul, dataFilm }) {
                 {/* Isi Detail Modal */}
                 <div className="modal-body">
                   {/* Deretan Tombol Play, Check, Dropdown */}
-                  <div className="modal-actions">
+                  <div className="modal-film-actions">
                     <div className="actions-left">
                       <button className="btn-aksi btn-play">
                         <ion-icon name="play"></ion-icon>

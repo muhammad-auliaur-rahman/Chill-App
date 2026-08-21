@@ -67,7 +67,7 @@ function LandScapeMovie() {
                   {/* Isi Body Modal */}
                   <div className="modal-body">
                     {/* Baris Tombol Aksi */}
-                    <div className="modal-actions">
+                    <div className="modal-film-actions">
                       <div className="actions-left">
                         <button className="btn-aksi btn-play">
                           <ion-icon name="play"></ion-icon>
